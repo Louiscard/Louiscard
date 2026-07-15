@@ -36,4 +36,4 @@
 
 🤝 [**用工具打造个人生产力系统**](https://www.zaih.com/falcon/mentors/2biw3djuy4h) — 在行 1 对 1 咨询，200+ 学员，评分 9.6。
 
-📋 [**工具推荐清单**](https://www.notion.so/3d386f847c51431e9780e660c8bb1248?v=6d9ca8893cb849d49d59be1bbd9250ed) — 我自己在用的生产力工具，持续更新。
+📋 [**工具推荐清单**](https://louiscard.notion.site/3d386f847c51431e9780e660c8bb1248?v=6d9ca8893cb849d49d59be1bbd9250ed&pvs=73) — 我自己在用的生产力工具，持续更新。

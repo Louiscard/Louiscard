@@ -36,4 +36,4 @@ Helping people build their own productivity systems.
 
 🤝 [**用工具打造个人生产力系统**](https://www.zaih.com/falcon/mentors/2biw3djuy4h) — 1-on-1 coaching on 在行 (Zaih). 200+ mentees, rated 9.6.
 
-📋 [**工具推荐清单**](https://www.notion.so/3d386f847c51431e9780e660c8bb1248?v=6d9ca8893cb849d49d59be1bbd9250ed) — The productivity tools I actually use, kept up to date.
+📋 [**工具推荐清单**](https://louiscard.notion.site/3d386f847c51431e9780e660c8bb1248?v=6d9ca8893cb849d49d59be1bbd9250ed&pvs=73) — The productivity tools I actually use, kept up to date.
